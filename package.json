@@ -1,14 +1,14 @@
 {
-  "name": "tmx-scheduler",
+  "name": "tmx-dispatch",
   "version": "0.1.0",
   "private": true,
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/TokenMinds-co/tmx-scheduler.git"
+    "url": "https://github.com/TokenMinds-co/tmx-dispatch.git"
   },
-  "homepage": "https://github.com/TokenMinds-co/tmx-scheduler#readme",
-  "bugs": "https://github.com/TokenMinds-co/tmx-scheduler/issues",
+  "homepage": "https://github.com/TokenMinds-co/tmx-dispatch#readme",
+  "bugs": "https://github.com/TokenMinds-co/tmx-dispatch/issues",
   "packageManager": "pnpm@11.24.0",
   "engines": {
     "node": ">=20"
@@ -18,7 +18,7 @@
     "dev": "pnpm -r --parallel --filter ./backend --filter ./frontend dev",
     "dev:backend": "pnpm --filter backend dev",
     "dev:frontend": "pnpm --filter frontend dev",
-    "build": "pnpm --filter @tmx-scheduler/shared build && pnpm -r --filter ./backend --filter ./frontend build",
+    "build": "pnpm --filter @tmx-dispatch/shared build && pnpm -r --filter ./backend --filter ./frontend build",
     "typecheck": "pnpm -r typecheck",
     "test": "pnpm --filter backend test",
     "lint": "eslint .",

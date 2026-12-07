@@ -11,7 +11,7 @@ import {
   type AccountDto,
   type DomainCheck,
   type SignatureDto,
-} from '@tmx-scheduler/shared';
+} from '@tmx-dispatch/shared';
 import useSWR from 'swr';
 import { Shell } from '@/components/Shell';
 import { SIGNATURE_NONE, SignaturePicker } from '@/components/SignaturePicker';
@@ -105,7 +105,7 @@ const PROVIDERS: Provider[] = [
               'https://myaccount.google.com/apppasswords',
               'myaccount.google.com/apppasswords',
             )}{' '}
-            and give it a name like <em>TMX Scheduler</em>.
+            and give it a name like <em>TMX Dispatch</em>.
           </>
         ),
         path: ['myaccount.google.com', 'App passwords', 'Create'],
@@ -162,7 +162,7 @@ const PROVIDERS: Provider[] = [
               'https://myaccount.google.com/apppasswords',
               'myaccount.google.com/apppasswords',
             )}{' '}
-            and name it <em>TMX Scheduler</em>.
+            and name it <em>TMX Dispatch</em>.
           </>
         ),
         path: ['myaccount.google.com', 'App passwords', 'Create'],

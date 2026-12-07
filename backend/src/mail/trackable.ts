@@ -1,7 +1,7 @@
 import {
   decodeSignatureState,
   normaliseSignatureUrl,
-} from '@tmx-scheduler/shared';
+} from '@tmx-dispatch/shared';
 
 /**
  * Whether a message will carry a link that tracking can follow.

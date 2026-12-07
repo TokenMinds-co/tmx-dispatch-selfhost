@@ -3,7 +3,7 @@ const nextConfig = {
   reactStrictMode: true,
   // The shared contracts package ships TypeScript-compiled CJS; transpiling it
   // here keeps one source of truth for statuses and DTOs across both apps.
-  transpilePackages: ['@tmx-scheduler/shared'],
+  transpilePackages: ['@tmx-dispatch/shared'],
   // Linting runs from the repo root (`pnpm lint`) with the shared config;
   // `next lint` is deprecated in 15.5 and gone in 16.
   eslint: { ignoreDuringBuilds: true },

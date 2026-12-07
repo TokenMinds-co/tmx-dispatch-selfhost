@@ -6,7 +6,7 @@ import {
   IsString,
   MinLength,
 } from 'class-validator';
-import { UserRole } from '@tmx-scheduler/shared';
+import { UserRole } from '@tmx-dispatch/shared';
 
 export class LoginDto {
   @IsEmail()

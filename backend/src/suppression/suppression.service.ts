@@ -4,7 +4,7 @@ import {
   Paginated,
   SuppressionDto,
   SuppressionReason,
-} from '@tmx-scheduler/shared';
+} from '@tmx-dispatch/shared';
 import { PrismaService } from '../prisma/prisma.service';
 
 @Injectable()

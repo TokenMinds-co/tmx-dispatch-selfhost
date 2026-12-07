@@ -13,7 +13,7 @@ const jakarta = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  title: 'TMX Scheduler',
+  title: 'TMX Dispatch',
   description: 'Schedule and send outreach from multiple company mailboxes.',
 };
 

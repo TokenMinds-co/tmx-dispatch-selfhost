@@ -33,5 +33,5 @@ First public release.
 - Docker image for the backend; Docker Compose for local Postgres, Redis and
   Mailpit; GitHub Actions CI and a gated deploy workflow.
 
-[Unreleased]: https://github.com/TokenMinds-co/tmx-scheduler/compare/v0.1.0...HEAD
-[0.1.0]: https://github.com/TokenMinds-co/tmx-scheduler/releases/tag/v0.1.0
+[Unreleased]: https://github.com/TokenMinds-co/tmx-dispatch/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/TokenMinds-co/tmx-dispatch/releases/tag/v0.1.0

@@ -10,7 +10,7 @@ import type {
   EmailEventDto,
   TrackingBreakdown,
   TrackingStats,
-} from '@tmx-scheduler/shared';
+} from '@tmx-dispatch/shared';
 
 /** A hit, as observed at the endpoint. */
 export interface TrackingHit {

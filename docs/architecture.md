@@ -167,14 +167,14 @@ separate decision from the storage engine.
 ```
 backend/           NestJS API + poller + send worker (Prisma + Postgres, BullMQ + Redis)
 frontend/          Next.js admin UI
-packages/shared/   TypeScript contracts both sides import (@tmx-scheduler/shared)
+packages/shared/   TypeScript contracts both sides import (@tmx-dispatch/shared)
 docs/              This page, the deployment guide, screenshots
 docker-compose.yml Postgres, Redis and Mailpit for local work
 backend/Dockerfile Production image; backend/docker-compose*.yml run it
 .github/workflows/ ci.yml checks every push and PR; deploy.yml ships main
 ```
 
-`backend` and `frontend` import `@tmx-scheduler/shared` through its compiled
+`backend` and `frontend` import `@tmx-dispatch/shared` through its compiled
 `dist/`, so `pnpm build` runs shared → backend → frontend in that order, and
 editing `packages/shared` means rebuilding it
-(`pnpm --filter @tmx-scheduler/shared dev` watches).
+(`pnpm --filter @tmx-dispatch/shared dev` watches).

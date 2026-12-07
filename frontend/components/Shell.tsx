@@ -189,7 +189,7 @@ export function Shell({ children }: { children: ReactNode }) {
       <div className={cx('px-5 py-5', !wide && 'flex justify-center px-0')}>
         <Link
           href="/queue"
-          aria-label="TMX Scheduler"
+          aria-label="TMX Dispatch"
           className="flex items-baseline gap-1.5"
         >
           <span className="text-xl font-extrabold tracking-tight text-white">
@@ -257,7 +257,7 @@ export function Shell({ children }: { children: ReactNode }) {
       <div className="px-3 pb-5">
         {wide && (
           <p className="px-2 pb-2 text-[11px] text-[var(--color-sidebar-muted)]">
-            TMX Scheduler · {VERSION}
+            TMX Dispatch · {VERSION}
           </p>
         )}
         <button
@@ -324,7 +324,7 @@ export function Shell({ children }: { children: ReactNode }) {
 
           <nav aria-label="Breadcrumb" className="min-w-0 truncate text-sm">
             <Link href="/queue" className="text-muted hover:text-ink">
-              TMX Scheduler
+              TMX Dispatch
             </Link>
             {crumbs.map((crumb, i) => (
               <span key={crumb}>

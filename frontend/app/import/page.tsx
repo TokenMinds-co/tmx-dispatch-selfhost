@@ -3,12 +3,12 @@
 import { useRouter } from 'next/navigation';
 import useSWR from 'swr';
 import { useRef, useState, type DragEvent } from 'react';
-import type { AccountDto, ImportResult } from '@tmx-scheduler/shared';
+import type { AccountDto, ImportResult } from '@tmx-dispatch/shared';
 import {
   COMMON_TIMEZONES,
   DEFAULTS,
   IMPORT_COLUMNS,
-} from '@tmx-scheduler/shared';
+} from '@tmx-dispatch/shared';
 import { Shell } from '@/components/Shell';
 import { ICONS, Icon } from '@/components/icons';
 import { api, fetcher } from '@/lib/api';
@@ -82,7 +82,7 @@ function downloadTemplate(sender: string) {
   const url = URL.createObjectURL(blob);
   const link = document.createElement('a');
   link.href = url;
-  link.download = 'tmx-scheduler-template.csv';
+  link.download = 'tmx-dispatch-template.csv';
   link.click();
   URL.revokeObjectURL(url);
 }

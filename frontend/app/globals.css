@@ -1,7 +1,7 @@
 @import 'tailwindcss';
 
 /*
- * TMX Scheduler palette. One token set, defined light-first and redefined for
+ * TMX Dispatch palette. One token set, defined light-first and redefined for
  * dark, so a status pill in the queue and a stat tile on the dashboard cannot
  * drift apart. Dark is a deep violet rather than a neutral slate — the brand
  * reads as purple in both themes instead of losing its identity at night.
