@@ -44,7 +44,7 @@ jobs:
   # -------------------------------------------------------------------------
   build-and-push:
     name: Build & Push Image
-    if: github.repository == 'TokenMinds-co/tmx-scheduler'
+    if: github.repository == 'TokenMinds-co/tmx-dispatch'
     runs-on: ubuntu-latest
     permissions:
       contents: read
@@ -119,7 +119,7 @@ jobs:
   # -------------------------------------------------------------------------
   deploy:
     name: Deploy to Server
-    if: github.repository == 'TokenMinds-co/tmx-scheduler'
+    if: github.repository == 'TokenMinds-co/tmx-dispatch'
     needs: build-and-push
     runs-on: ubuntu-latest
     permissions:

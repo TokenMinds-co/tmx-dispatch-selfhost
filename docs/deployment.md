@@ -78,8 +78,8 @@ quietly bringing up an API that can reach neither. Addresses come from
 One-time setup:
 
 ```bash
-git clone https://github.com/TokenMinds-co/tmx-scheduler.git
-cp tmx-scheduler/backend/.env.example tmx-scheduler/backend/.env
+git clone https://github.com/TokenMinds-co/tmx-dispatch.git
+cp tmx-dispatch/backend/.env.example tmx-dispatch/backend/.env
 # fill in: DATABASE_URL and REDIS_URL (by container name), CREDS_KEY,
 # JWT_SECRET, UNSUBSCRIBE_SECRET, TRACKING_SECRET, PUBLIC_API_URL,
 # TRACKING_BASE_URL, CORS_ORIGINS, SEED_ADMIN_*
@@ -88,7 +88,7 @@ cp tmx-scheduler/backend/.env.example tmx-scheduler/backend/.env
 docker network create postgres_network && docker network connect postgres_network <postgres container>
 docker network create redis_network    && docker network connect redis_network <redis container>
 
-cd tmx-scheduler
+cd tmx-dispatch
 IMAGE_TAG=production-latest docker compose -f backend/docker-compose-production.yml up -d
 ```
 
@@ -109,7 +109,7 @@ production API URL:
 
 ```bash
 pnpm install --frozen-lockfile
-pnpm --filter @tmx-scheduler/shared build
+pnpm --filter @tmx-dispatch/shared build
 NEXT_PUBLIC_API_URL=https://api.example.com/api pnpm --filter frontend build
 pnpm --filter frontend start          # serves on :3000; put it behind the same reverse proxy
 ```
@@ -118,7 +118,8 @@ The API must list the UI's origin in `CORS_ORIGINS`.
 
 On Vercel or a similar host: root directory `frontend`, install command
 `pnpm install`, build command
-`pnpm --filter @tmx-scheduler/shared build && pnpm --filter frontend build`,
+`pnpm --filter ../packages/shared build && next build` (a path filter, so a
+package rename cannot break it),
 and `NEXT_PUBLIC_API_URL` as an environment variable.
 
 A frontend Docker image is not provided yet; the issue tracking it is linked
@@ -133,7 +134,7 @@ Two workflows in `.github/workflows/`:
 | `ci.yml`     | every push and pull request, any fork                      | install → build shared → typecheck → lint → format check → unit tests → build both apps; applies every migration to an empty Postgres and fails on schema drift; scans history with gitleaks; builds the backend image without pushing |
 | `deploy.yml` | push to `main` touching backend paths, or **Run workflow** | builds the image, pushes it to GHCR tagged `<short-sha>` and `production-latest`, then deploys it over SSH and verifies                                                                                                                |
 
-`deploy.yml` is guarded with `if: github.repository == 'TokenMinds-co/tmx-scheduler'`,
+`deploy.yml` is guarded with `if: github.repository == 'TokenMinds-co/tmx-dispatch'`,
 so on a fork it is a no-op rather than a red run. To use it for your own
 server: change that guard to your repository, add the three secrets below, do
 the one-time server setup above, and make sure the server's clone of the repo

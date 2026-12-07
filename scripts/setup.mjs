@@ -76,7 +76,7 @@ Save that password now — it is only printed here. Change it after signing in.
 
 console.log(`Next:
   pnpm infra:up                              start Postgres, Redis and Mailpit
-  pnpm --filter @tmx-scheduler/shared build  build the shared contracts
+  pnpm --filter @tmx-dispatch/shared build  build the shared contracts
   pnpm --filter backend db:migrate           create the Postgres tables
   pnpm dev                                   API on :4000, UI on :3000
 

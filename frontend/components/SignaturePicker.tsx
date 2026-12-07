@@ -6,7 +6,7 @@ import {
   fillSignature,
   type AccountDto,
   type SignatureDto,
-} from '@tmx-scheduler/shared';
+} from '@tmx-dispatch/shared';
 import { fetcher } from '@/lib/api';
 import { Alert, Field, Select } from './ui';
 

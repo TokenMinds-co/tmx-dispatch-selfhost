@@ -1,6 +1,6 @@
 # Security policy
 
-TMX Scheduler stores mailbox credentials and sends mail on your behalf, so we
+TMX Dispatch stores mailbox credentials and sends mail on your behalf, so we
 take reports seriously and would rather hear about a false alarm than miss a
 real one.
 
@@ -17,8 +17,8 @@ real one.
 **Please do not open a public issue.**
 
 Report it privately through GitHub's advisory form:
-<https://github.com/TokenMinds-co/tmx-scheduler/security/advisories/new>.
-If you cannot use that, email <tech@tokenminds.co> with "TMX Scheduler
+<https://github.com/TokenMinds-co/tmx-dispatch/security/advisories/new>.
+If you cannot use that, email <tech@tokenminds.co> with "TMX Dispatch
 security" in the subject.
 
 Include what you can of:

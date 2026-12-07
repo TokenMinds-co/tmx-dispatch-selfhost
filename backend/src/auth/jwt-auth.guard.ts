@@ -7,7 +7,7 @@ import {
 import { Reflector } from '@nestjs/core';
 import { JwtService } from '@nestjs/jwt';
 import { Request } from 'express';
-import { UserRole } from '@tmx-scheduler/shared';
+import { UserRole } from '@tmx-dispatch/shared';
 import { ApiException } from '../common/errors';
 import { AuthUser } from '../common/decorators/current-user.decorator';
 

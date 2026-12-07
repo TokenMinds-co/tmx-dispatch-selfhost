@@ -2,7 +2,7 @@ import {
   EMPTY_SIGNATURE_FIELDS,
   renderSignatureHtml,
   withSignatureState,
-} from '@tmx-scheduler/shared';
+} from '@tmx-dispatch/shared';
 import { MessageBuilder, type SendingAccount } from './message-builder';
 import type { CryptoService } from '../common/crypto.service';
 import type { TrackingService } from '../tracking/tracking.service';

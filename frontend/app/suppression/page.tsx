@@ -6,8 +6,8 @@ import type {
   Paginated,
   SuppressionDto,
   SuppressionReason,
-} from '@tmx-scheduler/shared';
-import { SUPPRESSION_REASONS } from '@tmx-scheduler/shared';
+} from '@tmx-dispatch/shared';
+import { SUPPRESSION_REASONS } from '@tmx-dispatch/shared';
 import { Shell } from '@/components/Shell';
 import { ICONS, Icon } from '@/components/icons';
 import { api, fetcher } from '@/lib/api';

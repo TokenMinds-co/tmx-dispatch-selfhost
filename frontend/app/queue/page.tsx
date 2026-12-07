@@ -12,8 +12,8 @@ import type {
   EmailStatus,
   Paginated,
   QueueStats,
-} from '@tmx-scheduler/shared';
-import { EMAIL_STATUSES } from '@tmx-scheduler/shared';
+} from '@tmx-dispatch/shared';
+import { EMAIL_STATUSES } from '@tmx-dispatch/shared';
 import { Shell } from '@/components/Shell';
 import { ICONS, Icon } from '@/components/icons';
 import { api, fetcher } from '@/lib/api';

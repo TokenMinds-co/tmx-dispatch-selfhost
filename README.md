@@ -1,6 +1,6 @@
-# TMX Scheduler
+# TMX Dispatch
 
-[![CI](https://github.com/TokenMinds-co/tmx-scheduler/actions/workflows/ci.yml/badge.svg)](https://github.com/TokenMinds-co/tmx-scheduler/actions/workflows/ci.yml)
+[![CI](https://github.com/TokenMinds-co/tmx-dispatch/actions/workflows/ci.yml/badge.svg)](https://github.com/TokenMinds-co/tmx-dispatch/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 **Self-hosted outreach email scheduler.** Import a spreadsheet, send each row
@@ -77,11 +77,11 @@ You need Node 22 (`.nvmrc`), pnpm (`corepack enable` installs the pinned
 version) and Docker.
 
 ```bash
-git clone https://github.com/TokenMinds-co/tmx-scheduler.git && cd tmx-scheduler
+git clone https://github.com/TokenMinds-co/tmx-dispatch.git && cd tmx-dispatch
 pnpm install
 pnpm setup                                   # env files with fresh secrets; prints the admin password
 pnpm infra:up                                # Postgres, Redis and Mailpit, all on 127.0.0.1
-pnpm --filter @tmx-scheduler/shared build    # both apps import the built contracts
+pnpm --filter @tmx-dispatch/shared build    # both apps import the built contracts
 pnpm --filter backend db:migrate             # creates the tables
 pnpm dev                                     # API on :4000, UI on :3000
 ```
@@ -211,7 +211,7 @@ Known gaps, each an open issue:
 - **Frontend image**, **frontend tests**, and a **configurable default
   timezone** for new mailboxes.
 
-Issues labelled [`good first issue`](https://github.com/TokenMinds-co/tmx-scheduler/labels/good%20first%20issue)
+Issues labelled [`good first issue`](https://github.com/TokenMinds-co/tmx-dispatch/labels/good%20first%20issue)
 are scoped for a first contribution.
 
 ## Contributing and security

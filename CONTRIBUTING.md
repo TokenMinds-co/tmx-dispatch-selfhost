@@ -9,11 +9,11 @@ You need Node 22 (`.nvmrc`; `nvm use` picks it up), pnpm (`corepack enable`
 installs the version pinned in `package.json`) and Docker.
 
 ```bash
-git clone https://github.com/TokenMinds-co/tmx-scheduler.git && cd tmx-scheduler
+git clone https://github.com/TokenMinds-co/tmx-dispatch.git && cd tmx-dispatch
 pnpm install
 pnpm setup                                   # env files with fresh secrets; prints the admin password
 pnpm infra:up                                # Postgres, Redis, Mailpit
-pnpm --filter @tmx-scheduler/shared build
+pnpm --filter @tmx-dispatch/shared build
 pnpm --filter backend db:migrate
 pnpm dev
 ```
@@ -21,9 +21,9 @@ pnpm dev
 Everything sent in development lands in Mailpit at <http://localhost:8025>;
 nothing leaves the machine.
 
-**The one gotcha:** `backend` and `frontend` import `@tmx-scheduler/shared`
+**The one gotcha:** `backend` and `frontend` import `@tmx-dispatch/shared`
 through its compiled `dist/`. After editing anything in `packages/shared`,
-rebuild it — or run `pnpm --filter @tmx-scheduler/shared dev` in a second
+rebuild it — or run `pnpm --filter @tmx-dispatch/shared dev` in a second
 terminal to have it rebuild on save. A stale `dist/` shows up as a type error
 that makes no sense.
 

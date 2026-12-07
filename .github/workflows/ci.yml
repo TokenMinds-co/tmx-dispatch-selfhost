@@ -46,10 +46,10 @@ jobs:
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
 
-      # Before anything else: both apps import @tmx-scheduler/shared through
+      # Before anything else: both apps import @tmx-dispatch/shared through
       # its dist/, which does not exist until this runs.
       - name: Build shared contracts
-        run: pnpm --filter @tmx-scheduler/shared build
+        run: pnpm --filter @tmx-dispatch/shared build
 
       - name: Type check
         run: pnpm typecheck

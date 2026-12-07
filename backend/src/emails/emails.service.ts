@@ -7,7 +7,7 @@ import {
   EmailStatus,
   Paginated,
   QueueStats,
-} from '@tmx-scheduler/shared';
+} from '@tmx-dispatch/shared';
 import { AppConfig, CONFIG } from '../config/configuration';
 import { ApiException } from '../common/errors';
 import { sentTodayOf } from '../accounts/daily-counter';

@@ -3,7 +3,7 @@ import type { SendMailOptions } from 'nodemailer';
 import { AppConfig, CONFIG } from '../config/configuration';
 import { CryptoService } from '../common/crypto.service';
 import { escapeHtml, textToHtml } from '../common/html';
-import { fillSignature } from '@tmx-scheduler/shared';
+import { fillSignature } from '@tmx-dispatch/shared';
 import { rewriteLinks } from './link-rewrite';
 import { signatureCallToAction } from './trackable';
 import { TrackingService } from '../tracking/tracking.service';

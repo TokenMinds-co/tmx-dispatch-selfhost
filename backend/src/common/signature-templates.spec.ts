@@ -8,7 +8,7 @@ import {
   fillSignature,
   SENDER_EMAIL_PLACEHOLDER,
   type SignatureFields,
-} from '@tmx-scheduler/shared';
+} from '@tmx-dispatch/shared';
 import { sanitizeSignatureHtml, htmlToText } from './html';
 
 /**

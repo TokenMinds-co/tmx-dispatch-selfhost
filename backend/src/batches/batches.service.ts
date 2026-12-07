@@ -5,7 +5,7 @@ import {
   BatchStats,
   EMAIL_STATUSES,
   EmailStatus,
-} from '@tmx-scheduler/shared';
+} from '@tmx-dispatch/shared';
 import { ApiException } from '../common/errors';
 import { PrismaService } from '../prisma/prisma.service';
 import { TrackingService } from '../tracking/tracking.service';

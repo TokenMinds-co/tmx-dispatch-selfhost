@@ -1,4 +1,4 @@
-# Local infrastructure for TMX Scheduler: Postgres, Redis and Mailpit.
+# Local infrastructure for TMX Dispatch: Postgres, Redis and Mailpit.
 #
 # Every port below is published on 127.0.0.1 only. Redis runs without
 # authentication and Postgres with a throwaway password, so binding either to

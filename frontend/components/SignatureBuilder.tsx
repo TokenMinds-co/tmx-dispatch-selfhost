@@ -13,7 +13,7 @@ import {
   withSignatureState,
   type SignatureFields,
   type SignatureTemplateId,
-} from '@tmx-scheduler/shared';
+} from '@tmx-dispatch/shared';
 import { ICONS, Icon } from './icons';
 import { Checkbox, Field, Input, Textarea, cx } from './ui';
 
