@@ -197,7 +197,7 @@ export function Shell({ children }: { children: ReactNode }) {
           </span>
           {wide && (
             <span className="text-base font-medium tracking-tight text-[var(--color-sidebar-muted)]">
-              Scheduler
+              Dispatch
             </span>
           )}
         </Link>
