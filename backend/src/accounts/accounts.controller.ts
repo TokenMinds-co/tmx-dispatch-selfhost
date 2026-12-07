@@ -128,7 +128,7 @@ export class AccountsController {
         subject: dto.subject ?? `Test from ${account.displayName}`,
         bodyText:
           dto.body ??
-          'This is a test message from the mail scheduler.\n\nIf the signature below looks right, the mailbox is ready.',
+          'This is a test message from TMX Dispatch.\n\nIf the signature below looks right, the mailbox is ready.',
         firstName: actor.name.split(' ')[0],
         includeUnsubscribe: false,
       }),

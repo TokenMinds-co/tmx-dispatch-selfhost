@@ -51,7 +51,7 @@ export default function LoginPage() {
             TMX
           </span>
           <span className="text-lg font-semibold tracking-tight">
-            Scheduler
+            Dispatch
           </span>
         </h1>
         <p className="mt-1 mb-5 text-sm text-muted">
